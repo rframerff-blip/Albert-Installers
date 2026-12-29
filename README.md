@@ -52,7 +52,10 @@ Get-FileHash .\AlbertSetup35B.exe -Algorithm SHA256
 
 Albert is free. If it helps you and you would like to support its development, a donation is welcome.
 
-Donation link coming soon.
+[![Support Albert on Ko-fi](https://img.shields.io/badge/Support%20Albert-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/lifefaithmatters)
+
+**[Support Albert on Ko-fi](https://ko-fi.com/lifefaithmatters)**
+
 
 ## Original README
 
