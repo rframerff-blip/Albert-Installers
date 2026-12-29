@@ -2,7 +2,7 @@
 
 Albert is a free, private personal assistant that runs on your own Windows PC. It keeps your notes, patient and health records, receipts, documents and other records in a local database, and it answers questions with local Qwen AI models, so your everyday records stay on your computer. You can type or talk to Albert. Optional extras such as voice, Google Calendar, Tailscale phone access, and paid Grok or Claude connections can be set up later if you want them.
 
-These are the Windows 11 x64 online installers built on December 21, 2026. Setup needs internet access, because it downloads the AI models and other components.
+These are the Windows 11 x64 online installers built on December 29, 2026. Setup needs internet access, because it downloads the AI models and other components.
 
 ## Which installer do I need?
 
