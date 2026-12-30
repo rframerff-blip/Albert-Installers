@@ -2,7 +2,7 @@
 
 Albert is a free, private personal assistant that runs on your own Windows PC. It keeps your notes, patient and health records, receipts, documents and other records in a local database, and it answers questions with local Qwen AI models, so your everyday records stay on your computer. You can type or talk to Albert. Optional extras such as voice, Google Calendar, Tailscale phone access, and paid Grok or Claude connections can be set up later if you want them.
 
-These are the Windows 11 x64 online installers built on December 29, 2026. Setup needs internet access, because it downloads the AI models and other components.
+These are the Windows 11 x64 online installers built on December 30, 2026. Setup needs internet access, because it downloads the AI models and other components.
 
 ## Which installer do I need?
 
@@ -44,9 +44,9 @@ Get-FileHash .\AlbertSetup35B.exe -Algorithm SHA256
 
 | File | SHA-256 |
 |---|---|
-| AlbertSetup35B.exe | `012d1afcf884dc896de29b9a9c07eb25b072d9d7508a5b32f25a7031321fa15b` |
-| AlbertSetupV1-8.exe | `22c416dda91c214a99546ae0c1f65bbff687929d12a08073c9e9e2c87b5dad93` |
-| AlbertSetupVL-4B.exe | `08aca359dd08a6f8578e802e63340a7d655a574ccf9996c604a3b726c72234d2` |
+| AlbertSetup35B.exe | `067b708b3a8f0df949d52a2f7a5543c0a8e1f6023d876b69259cdba767775a8d` |
+| AlbertSetupV1-8.exe | `986e1bc5b24596b227bdedc230c82bbd667afbb5cece9dca8e2cfb175165e796` |
+| AlbertSetupVL-4B.exe | `d6f1c9f3c0a052fbad4daf8d8d253a5e035d55987063758af9802f7c6296b3f0` |
 
 ## Support Albert
 
