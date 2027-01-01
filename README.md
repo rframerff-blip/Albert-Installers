@@ -98,6 +98,8 @@ This preview is unsigned. Do not disable Windows security checks.
 
 The GPL source for these Windows installers is at [github.com/rframerff-blip/Albert](https://github.com/rframerff-blip/Albert).
 
+Linux edition source: [github.com/rframerff-blip/Albert-Linux](https://github.com/rframerff-blip/Albert-Linux).
+
 - [Albert-Source-v2026.12.21.zip](https://github.com/rframerff-blip/Albert-Installers/releases/latest/download/Albert-Source-v2026.12.21.zip)
 - [Albert-Source-v2026.12.21.zip.sha256](https://github.com/rframerff-blip/Albert-Installers/releases/latest/download/Albert-Source-v2026.12.21.zip.sha256)
 
