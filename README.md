@@ -93,6 +93,14 @@ See windows/installer/README.md in the Windows project for details.
 This preview is unsigned. Do not disable Windows security checks.
 ```
 
+
+## Source code
+
+The GPL source for these Windows installers is at [github.com/rframerff-blip/Albert](https://github.com/rframerff-blip/Albert).
+
+- [Albert-Source-v2026.12.21.zip](https://github.com/rframerff-blip/Albert-Installers/releases/latest/download/Albert-Source-v2026.12.21.zip)
+- [Albert-Source-v2026.12.21.zip.sha256](https://github.com/rframerff-blip/Albert-Installers/releases/latest/download/Albert-Source-v2026.12.21.zip.sha256)
+
 ## License
 
 Albert is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later). See LICENSE. Copyright (C) 2026 Randal Frame.
