@@ -92,3 +92,7 @@ For a non-installing package check: append /Check
 See windows/installer/README.md in the Windows project for details.
 This preview is unsigned. Do not disable Windows security checks.
 ```
+
+## License
+
+Albert is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later). See LICENSE. Copyright (C) 2026 Randal Frame.
