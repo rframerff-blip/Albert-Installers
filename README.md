@@ -44,9 +44,9 @@ Get-FileHash .\AlbertSetup35B.exe -Algorithm SHA256
 
 | File | SHA-256 |
 |---|---|
-| AlbertSetup35B.exe | `6b451be17ea994216c09c93a06a3e4dbd8ed96f31809d2596ec70cb2dca1e4f5` |
-| AlbertSetupV1-8.exe | `5815ed891056025cae2cd9be2beb354e13eb2ace0fc7c698a1e6db648fdb2f15` |
-| AlbertSetupVL-4B.exe | `ad2c4658e254c956a5686b6dee0f8eebfb0eed2cfe544a5d53da255bb18a9993` |
+| AlbertSetup35B.exe | `1ebe5bb8fac2cd5327ca703bed0374cb75603d4793e7836cb674676caa434cea` |
+| AlbertSetupV1-8.exe | `ba0de84ccf4a5094b2c0cf46742c8f5f408891b4b0e88c8b6f72fa13759cd8d7` |
+| AlbertSetupVL-4B.exe | `d903a291925d7f63f620acb6499f04649a2ac5eab8ae55ecbf3fa6e4d894a7d5` |
 
 ## Support Albert
 
