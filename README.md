@@ -44,9 +44,9 @@ Get-FileHash .\AlbertSetup35B.exe -Algorithm SHA256
 
 | File | SHA-256 |
 |---|---|
-| AlbertSetup35B.exe | `1ebe5bb8fac2cd5327ca703bed0374cb75603d4793e7836cb674676caa434cea` |
-| AlbertSetupV1-8.exe | `ba0de84ccf4a5094b2c0cf46742c8f5f408891b4b0e88c8b6f72fa13759cd8d7` |
-| AlbertSetupVL-4B.exe | `d903a291925d7f63f620acb6499f04649a2ac5eab8ae55ecbf3fa6e4d894a7d5` |
+| AlbertSetup35B.exe | `d7b7c6b2d44b6817db9c35b37e5ae49ab6b5d96dd380e197523194d93887e1dc` |
+| AlbertSetupV1-8.exe | `4a2b64d3415ca182a55d13a46f893b60c084cb3507432ab77c15a2dcb85d89c7` |
+| AlbertSetupVL-4B.exe | `814f39b96a4ce4c5cb372b626fb4c134170cac5ec6eb733429c5de7d4b39134b` |
 
 ## Support Albert
 
@@ -96,3 +96,5 @@ This preview is unsigned. Do not disable Windows security checks.
 ## License
 
 Albert is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later). See LICENSE. Copyright (C) 2026 Randal Frame.
+
+**Example data notice:** Fresh Windows installations ship with two clearly fictional [Example] records per user-data area and two [Example] playlists for demonstration only. They do not represent real people or real medical or financial data, and are safe to delete.
